@@ -1,6 +1,6 @@
 import type { Routine } from './types'
 
-const API_URL = 'http://localhost:3000/api/routines'
+const API_URL = `${import.meta.env.VITE_API_URL ?? 'http://localhost:3000'}/api/routines`
 
 export function getToday() {
   const now = new Date()
